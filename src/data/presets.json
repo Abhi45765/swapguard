@@ -13,7 +13,7 @@
     "id": "warn",
     "label": "Risky synthetic token",
     "symbol": "THINX",
-    "mint": "8THINxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
+    "mint": "8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
     "sizeUsd": 500,
     "query": "Can I safely swap 500 USDC into THINX?",
     "expected": "WARN",

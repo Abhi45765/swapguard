@@ -7,7 +7,7 @@
   "tokenInfo": {
     "data": {
       "attributes": {
-        "address": "8THINxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
+        "address": "8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
         "name": "Thin Example",
         "symbol": "THINX",
         "coingecko_coin_id": null,
@@ -62,7 +62,7 @@
     "data": {
       "attributes": {
         "token_prices": {
-          "8THINxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV": "0.04"
+          "8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV": "0.04"
         }
       }
     }
@@ -85,7 +85,7 @@
   },
   "jupiterQuote": {
     "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-    "outputMint": "8THINxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
+    "outputMint": "8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
     "inAmount": "500000000",
     "outAmount": "12000000000",
     "priceImpactPct": "1.8",
