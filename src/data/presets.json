@@ -11,22 +11,20 @@
   },
   {
     "id": "warn",
-    "label": "Risky synthetic token",
-    "symbol": "THINX",
-    "mint": "8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
+    "label": "JUP recorded from CoinGecko",
+    "symbol": "JUP",
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
     "sizeUsd": 500,
-    "query": "Can I safely swap 500 USDC into THINX?",
-    "expected": "WARN",
-    "synthetic": true
+    "query": "Can I safely swap 500 USDC into JUP?",
+    "expected": "WARN"
   },
   {
     "id": "block",
-    "label": "Dangerous synthetic token",
-    "symbol": "RUGX",
-    "mint": "9RUGXyN3xQ4oRsT6uV8wXyZaB5cDeFgHiJkMnPqRsTvW",
+    "label": "JupUSD recorded from CoinGecko",
+    "symbol": "JupUSD",
+    "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
     "sizeUsd": 500,
-    "query": "Can I safely swap 500 USDC into RUGX?",
-    "expected": "BLOCK",
-    "synthetic": true
+    "query": "Can I safely swap 500 USDC into JupUSD?",
+    "expected": "BLOCK"
   }
 ]

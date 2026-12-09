@@ -1,8 +1,8 @@
 {
   "meta": {
-    "dataMode": "synthetic",
-    "label": "SYNTHETIC SAMPLE for development - replace with npm run record:fixtures",
-    "recordedAt": null
+    "dataMode": "recorded",
+    "recordedAt": "2026-12-09T07:52:24.946Z",
+    "label": "Recorded snapshot of real CoinGecko/Solana data"
   },
   "tokenInfo": {
     "data": {
@@ -10,18 +10,18 @@
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
         "name": "USD Coin",
         "symbol": "USDC",
-        "coingecko_coin_id": null,
-        "gt_score": 95,
+        "coingecko_coin_id": "usd-coin",
+        "gt_score": 79.22077922077922,
         "gt_verified": true,
         "holders": {
-          "count": 2000000,
+          "count": 9682446,
           "distribution_percentage": {
-            "top_10": 18
+            "top_10": 43.572
           }
         },
-        "mint_authority": "no",
+        "mint_authority": "yes",
         "freeze_authority": "yes",
-        "is_honeypot": "no"
+        "is_honeypot": "unknown"
       }
     }
   },
@@ -29,17 +29,302 @@
     "data": [
       {
         "attributes": {
-          "name": "USDC / USDC",
-          "pool_created_at": "2020-10-01T00:00:00.000Z",
-          "reserve_in_usd": "80000000",
+          "name": "STELLAR / USDC",
+          "pool_created_at": "2026-12-09T01:45:30Z",
+          "reserve_in_usd": "1828013250.8465",
           "volume_usd": {
-            "h24": "20000000"
+            "h24": "3480988.85311802"
           },
           "price_change_percentage": {
-            "h24": "0.01"
+            "h24": "-0.4"
           },
-          "fdv_usd": "320000000",
-          "market_cap_usd": "240000000"
+          "fdv_usd": "8689426258.52277",
+          "market_cap_usd": "69337424998.1226"
+        }
+      },
+      {
+        "attributes": {
+          "name": "STELLAR / USDC",
+          "pool_created_at": "2026-12-08T10:12:02Z",
+          "reserve_in_usd": "1877238076.577",
+          "volume_usd": {
+            "h24": "2763046.37811656"
+          },
+          "price_change_percentage": {
+            "h24": "0.24"
+          },
+          "fdv_usd": "8714900487.51542",
+          "market_cap_usd": "69540697042.7447"
+        }
+      },
+      {
+        "attributes": {
+          "name": "STELLAR / USDC",
+          "pool_created_at": "2026-12-08T08:54:21Z",
+          "reserve_in_usd": "2485803664.7757",
+          "volume_usd": {
+            "h24": "1776540.32159708"
+          },
+          "price_change_percentage": {
+            "h24": "0.19"
+          },
+          "fdv_usd": "8709702534.98495",
+          "market_cap_usd": "69499219891.8947"
+        }
+      },
+      {
+        "attributes": {
+          "name": "MONERO / USDC",
+          "pool_created_at": "2026-12-08T00:58:38Z",
+          "reserve_in_usd": "792360877.7529",
+          "volume_usd": {
+            "h24": "5025400.67196675"
+          },
+          "price_change_percentage": {
+            "h24": "-0.12"
+          },
+          "fdv_usd": "8697646015.09042",
+          "market_cap_usd": "69403014685.8138"
+        }
+      },
+      {
+        "attributes": {
+          "name": "MONERO / USDC",
+          "pool_created_at": "2026-12-07T09:43:28Z",
+          "reserve_in_usd": "867052829.1649",
+          "volume_usd": {
+            "h24": "4230208.04462902"
+          },
+          "price_change_percentage": {
+            "h24": "0.63"
+          },
+          "fdv_usd": "8713556041.5472",
+          "market_cap_usd": "69529969013.2164"
+        }
+      },
+      {
+        "attributes": {
+          "name": "MONERO / USDC",
+          "pool_created_at": "2026-12-05T05:48:22Z",
+          "reserve_in_usd": "5935640594.9292",
+          "volume_usd": {
+            "h24": "423708.20639995"
+          },
+          "price_change_percentage": {
+            "h24": "0.02"
+          },
+          "fdv_usd": "8683963661.18125",
+          "market_cap_usd": "69293836109.4901"
+        }
+      },
+      {
+        "attributes": {
+          "name": "STELLAR / USDC",
+          "pool_created_at": "2026-12-08T09:11:30Z",
+          "reserve_in_usd": "1857652651.2962",
+          "volume_usd": {
+            "h24": "1309089.99744014"
+          },
+          "price_change_percentage": {
+            "h24": "0.22"
+          },
+          "fdv_usd": "8702832963.26776",
+          "market_cap_usd": "69444404027.2404"
+        }
+      },
+      {
+        "attributes": {
+          "name": "Solana / USDC",
+          "pool_created_at": "2026-11-23T16:54:50Z",
+          "reserve_in_usd": "1560961552.1758",
+          "volume_usd": {
+            "h24": "784859.038149907"
+          },
+          "price_change_percentage": {
+            "h24": "0.22"
+          },
+          "fdv_usd": "8732647756.70935",
+          "market_cap_usd": "69682311679.8962"
+        }
+      },
+      {
+        "attributes": {
+          "name": "STELLAR / USDC",
+          "pool_created_at": "2026-11-23T17:02:00Z",
+          "reserve_in_usd": "1331424392.2452",
+          "volume_usd": {
+            "h24": "785584.773050716"
+          },
+          "price_change_percentage": {
+            "h24": "0.12"
+          },
+          "fdv_usd": "8729494797.87769",
+          "market_cap_usd": "69657152591.1361"
+        }
+      },
+      {
+        "attributes": {
+          "name": "SOL / USDC",
+          "pool_created_at": "2026-05-01T00:00:06Z",
+          "reserve_in_usd": "14802408.1481",
+          "volume_usd": {
+            "h24": "68955834.1153854"
+          },
+          "price_change_percentage": {
+            "h24": "0.33"
+          },
+          "fdv_usd": "8695323754.05238",
+          "market_cap_usd": "69384484164.2626"
+        }
+      },
+      {
+        "attributes": {
+          "name": "APT / USDC",
+          "pool_created_at": "2026-11-14T18:23:34Z",
+          "reserve_in_usd": "4786357660.5203",
+          "volume_usd": {
+            "h24": "210888.12713049"
+          },
+          "price_change_percentage": {
+            "h24": "0.03"
+          },
+          "fdv_usd": "8687710103.26336",
+          "market_cap_usd": "69323730907.967"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BTW / USDC",
+          "pool_created_at": "2026-12-01T16:10:36Z",
+          "reserve_in_usd": "2254082220.0944",
+          "volume_usd": {
+            "h24": "423655.502559335"
+          },
+          "price_change_percentage": {
+            "h24": "-0.22"
+          },
+          "fdv_usd": "8690674843.41891",
+          "market_cap_usd": "69347388102.5917"
+        }
+      },
+      {
+        "attributes": {
+          "name": "MONERO / USDC",
+          "pool_created_at": "2026-12-08T20:32:06Z",
+          "reserve_in_usd": "880747874.1998",
+          "volume_usd": {
+            "h24": "1035500.95299671"
+          },
+          "price_change_percentage": {
+            "h24": "-0.1"
+          },
+          "fdv_usd": "8688991393.13663",
+          "market_cap_usd": "69333954982.3588"
+        }
+      },
+      {
+        "attributes": {
+          "name": "HYPE / USDC",
+          "pool_created_at": "2026-12-08T16:44:04Z",
+          "reserve_in_usd": "1228005345.1964",
+          "volume_usd": {
+            "h24": "548291.271077939"
+          },
+          "price_change_percentage": {
+            "h24": "0.45"
+          },
+          "fdv_usd": "8704704123.43457",
+          "market_cap_usd": "69459334981.6977"
+        }
+      },
+      {
+        "attributes": {
+          "name": "TAO / USDC",
+          "pool_created_at": "2026-06-18T10:48:00Z",
+          "reserve_in_usd": "5057190097.6222",
+          "volume_usd": {
+            "h24": "115066.869019351"
+          },
+          "price_change_percentage": {
+            "h24": "0.32"
+          },
+          "fdv_usd": "8737997391.36998",
+          "market_cap_usd": "69724999180.8903"
+        }
+      },
+      {
+        "attributes": {
+          "name": "EUL / USDC",
+          "pool_created_at": "2026-11-30T16:23:09Z",
+          "reserve_in_usd": "1301066487.1197",
+          "volume_usd": {
+            "h24": "423610.794092007"
+          },
+          "price_change_percentage": {
+            "h24": "0.23"
+          },
+          "fdv_usd": "8726181166.28454",
+          "market_cap_usd": "69630711411.336"
+        }
+      },
+      {
+        "attributes": {
+          "name": "XRP / USDC",
+          "pool_created_at": "2026-09-30T17:31:44Z",
+          "reserve_in_usd": "1513135017.4218",
+          "volume_usd": {
+            "h24": "355426.541522891"
+          },
+          "price_change_percentage": {
+            "h24": "0.13"
+          },
+          "fdv_usd": "8693164063.43638",
+          "market_cap_usd": "69367250876.1661"
+        }
+      },
+      {
+        "attributes": {
+          "name": "XLM / USDC",
+          "pool_created_at": "2026-11-24T15:47:27Z",
+          "reserve_in_usd": "1237747667.3116",
+          "volume_usd": {
+            "h24": "423207.731098415"
+          },
+          "price_change_percentage": {
+            "h24": "-0.2"
+          },
+          "fdv_usd": "8689535416.14703",
+          "market_cap_usd": "69338296023.2467"
+        }
+      },
+      {
+        "attributes": {
+          "name": "TAO / USDC",
+          "pool_created_at": "2026-07-11T14:13:10Z",
+          "reserve_in_usd": "4543154171.8556",
+          "volume_usd": {
+            "h24": "114872.477395287"
+          },
+          "price_change_percentage": {
+            "h24": "0.15"
+          },
+          "fdv_usd": "8707609178.72817",
+          "market_cap_usd": "69482515919.9487"
+        }
+      },
+      {
+        "attributes": {
+          "name": "QNT / USDC",
+          "pool_created_at": "2026-11-05T08:22:05Z",
+          "reserve_in_usd": "4406787928.1432",
+          "volume_usd": {
+            "h24": "114975.849880645"
+          },
+          "price_change_percentage": {
+            "h24": "0.41"
+          },
+          "fdv_usd": "8740494522.58741",
+          "market_cap_usd": "69744925082.0197"
         }
       }
     ]
@@ -50,19 +335,74 @@
         "holders": [
           {
             "rank": 1,
-            "address": "HolderUSDC111111111111111111111111111",
+            "address": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
             "label": null,
-            "percentage": "9"
+            "percentage": "19.7645"
+          },
+          {
+            "rank": 2,
+            "address": "H8BgJgae6qhMtf7BM2JtddywSQt11WdxHHxkGLNX5hss",
+            "label": null,
+            "percentage": "12.5589"
+          },
+          {
+            "rank": 3,
+            "address": "8Vkgsarud8mSc1gkzayGA7XhNQfq4wDJRxTWDgq8RaJD",
+            "label": null,
+            "percentage": "1.9938"
+          },
+          {
+            "rank": 4,
+            "address": "DBD8hAwLDRQkTsu6EqviaYNGKPnsAMmQonxf7AH8ZcFY",
+            "label": null,
+            "percentage": "1.7247"
+          },
+          {
+            "rank": 5,
+            "address": "4Dg89gRmz8rUrTRiBP6XzfWJWtEuAxEYAWXn64AE3xvi",
+            "label": null,
+            "percentage": "1.6448"
+          },
+          {
+            "rank": 6,
+            "address": "E1bQJ8eMMn3zmeSewW3HQ8zmJr7KR75JonbwAtWx2bux",
+            "label": null,
+            "percentage": "1.6312"
+          },
+          {
+            "rank": 7,
+            "address": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+            "label": null,
+            "percentage": "1.187"
+          },
+          {
+            "rank": 8,
+            "address": "7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
+            "label": null,
+            "percentage": "1.1324"
+          },
+          {
+            "rank": 9,
+            "address": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+            "label": null,
+            "percentage": "0.9785"
+          },
+          {
+            "rank": 10,
+            "address": "3csuXZKah5rgpb8RiwX9XfjrMxcp3u1K9mBdCwL51spj",
+            "label": null,
+            "percentage": "0.9562"
           }
         ]
       }
-    }
+    },
+    "unavailable": null
   },
   "price": {
     "data": {
       "attributes": {
         "token_prices": {
-          "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "1.00"
+          "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "0.9992559153480588"
         }
       }
     }
@@ -73,9 +413,9 @@
         "data": {
           "parsed": {
             "info": {
-              "mintAuthority": null,
-              "freezeAuthority": "FreezeAuthUSDC11111111111111111111",
-              "supply": "8000000000000000",
+              "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+              "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+              "supply": "8675090847306086",
               "decimals": 6
             }
           }
@@ -83,12 +423,5 @@
       }
     }
   },
-  "jupiterQuote": {
-    "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-    "inAmount": "500000000",
-    "outAmount": "500000000",
-    "priceImpactPct": "0.01",
-    "slippageBps": 50
-  }
+  "jupiterQuote": null
 }

@@ -1,0 +1,427 @@
+{
+  "meta": {
+    "dataMode": "recorded",
+    "recordedAt": "2026-12-09T07:52:24.946Z",
+    "label": "Recorded snapshot of real CoinGecko/Solana data"
+  },
+  "tokenInfo": {
+    "data": {
+      "attributes": {
+        "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "coingecko_coin_id": "jupiter-exchange-solana",
+        "gt_score": 89.6103896103896,
+        "gt_verified": true,
+        "holders": {
+          "count": 824795,
+          "distribution_percentage": {
+            "top_10": 64.6969
+          }
+        },
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown"
+      }
+    }
+  },
+  "pools": {
+    "data": [
+      {
+        "attributes": {
+          "name": "JUP / SOL",
+          "pool_created_at": "2024-03-19T03:11:43Z",
+          "reserve_in_usd": "1383662.6597",
+          "volume_usd": {
+            "h24": "624314.109319155"
+          },
+          "price_change_percentage": {
+            "h24": "-0.13"
+          },
+          "fdv_usd": "1369938990.15006",
+          "market_cap_usd": "662733073.923408"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / SOL",
+          "pool_created_at": "2026-05-01T00:00:03Z",
+          "reserve_in_usd": "418626.8204",
+          "volume_usd": {
+            "h24": "1151776.56904733"
+          },
+          "price_change_percentage": {
+            "h24": "-0.87"
+          },
+          "fdv_usd": "1366919065.17541",
+          "market_cap_usd": "661272129.913596"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / USDC",
+          "pool_created_at": "2024-05-27T22:12:00Z",
+          "reserve_in_usd": "178607.3442",
+          "volume_usd": {
+            "h24": "101928.26773271"
+          },
+          "price_change_percentage": {
+            "h24": "-0.73"
+          },
+          "fdv_usd": "1368076051.58432",
+          "market_cap_usd": "661831843.276585"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / JitoSOL",
+          "pool_created_at": "2024-03-19T03:11:43Z",
+          "reserve_in_usd": "301274.7805",
+          "volume_usd": {
+            "h24": "30430.0743171821"
+          },
+          "price_change_percentage": {
+            "h24": "-0.09"
+          },
+          "fdv_usd": "1368093549.74433",
+          "market_cap_usd": "661840308.33193"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / SOL",
+          "pool_created_at": "2024-04-24T11:12:00Z",
+          "reserve_in_usd": "163852.3801",
+          "volume_usd": {
+            "h24": "46290.8058845151"
+          },
+          "price_change_percentage": {
+            "h24": "-0.84"
+          },
+          "fdv_usd": "1369540183.46621",
+          "market_cap_usd": "662540143.886827"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / SOL 0.05%",
+          "pool_created_at": "2024-02-08T02:04:35Z",
+          "reserve_in_usd": "44809.1557",
+          "volume_usd": {
+            "h24": "107609.456258786"
+          },
+          "price_change_percentage": {
+            "h24": "-0.31"
+          },
+          "fdv_usd": "1366653579.21089",
+          "market_cap_usd": "661143696.216467"
+        }
+      },
+      {
+        "attributes": {
+          "name": "MET / JUP",
+          "pool_created_at": "2025-10-25T12:43:00Z",
+          "reserve_in_usd": "112976.6009",
+          "volume_usd": {
+            "h24": "20177.5511611066"
+          },
+          "price_change_percentage": {
+            "h24": "-0.67"
+          },
+          "fdv_usd": "1365808442.29461",
+          "market_cap_usd": "660734845.756381"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / bSOL",
+          "pool_created_at": "2024-03-19T03:11:43Z",
+          "reserve_in_usd": "157948.3629",
+          "volume_usd": {
+            "h24": "13120.576365362"
+          },
+          "price_change_percentage": {
+            "h24": "-0.23"
+          },
+          "fdv_usd": "1372106276.76119",
+          "market_cap_usd": "663781538.51066"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / USDC",
+          "pool_created_at": "2026-05-01T00:00:03Z",
+          "reserve_in_usd": "33425.9995",
+          "volume_usd": {
+            "h24": "53337.3050432707"
+          },
+          "price_change_percentage": {
+            "h24": "-0.43"
+          },
+          "fdv_usd": "1365141709.91678",
+          "market_cap_usd": "660412301.758859"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / SOL",
+          "pool_created_at": "2026-05-01T00:00:03Z",
+          "reserve_in_usd": "16024.4144",
+          "volume_usd": {
+            "h24": "60973.3996859392"
+          },
+          "price_change_percentage": {
+            "h24": "-0.87"
+          },
+          "fdv_usd": "1368054057.09294",
+          "market_cap_usd": "661821203.0386"
+        }
+      },
+      {
+        "attributes": {
+          "name": "MET / JUP",
+          "pool_created_at": "2025-10-28T04:02:00Z",
+          "reserve_in_usd": "30021.5902",
+          "volume_usd": {
+            "h24": "4458.3331752587"
+          },
+          "price_change_percentage": {
+            "h24": "-0.79"
+          },
+          "fdv_usd": "1368272913.73095",
+          "market_cap_usd": "661927078.945119"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / RAY 0.25%",
+          "pool_created_at": "2024-02-23T20:00:01Z",
+          "reserve_in_usd": "13800.0661",
+          "volume_usd": {
+            "h24": "4303.8042483313"
+          },
+          "price_change_percentage": {
+            "h24": "-0.75"
+          },
+          "fdv_usd": "1367023671.95073",
+          "market_cap_usd": "661322735.356802"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUPCAT / JUP",
+          "pool_created_at": "2026-09-06T10:16:53Z",
+          "reserve_in_usd": "24489.4726",
+          "volume_usd": {
+            "h24": "2139.0673230124"
+          },
+          "price_change_percentage": {
+            "h24": "-0.26"
+          },
+          "fdv_usd": "1366562181.94298",
+          "market_cap_usd": "661099481.114375"
+        }
+      },
+      {
+        "attributes": {
+          "name": "USDC / JUP",
+          "pool_created_at": "2024-07-06T18:03:51Z",
+          "reserve_in_usd": "7841.5162",
+          "volume_usd": {
+            "h24": "5050.7075983894"
+          },
+          "price_change_percentage": {
+            "h24": "-0.42"
+          },
+          "fdv_usd": "1364028337.43361",
+          "market_cap_usd": "659873687.431142"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / USDC",
+          "pool_created_at": "2024-03-19T03:11:43Z",
+          "reserve_in_usd": "77615.4973",
+          "volume_usd": {
+            "h24": "349.2253491998"
+          },
+          "price_change_percentage": {
+            "h24": "-0.21"
+          },
+          "fdv_usd": "1367399351.31195",
+          "market_cap_usd": "661504477.127542"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / USDC",
+          "pool_created_at": "2024-05-21T15:22:00Z",
+          "reserve_in_usd": "12500.5032",
+          "volume_usd": {
+            "h24": "1948.1779564424"
+          },
+          "price_change_percentage": {
+            "h24": "-0.67"
+          },
+          "fdv_usd": "1369723048.913",
+          "market_cap_usd": "662628608.395493"
+        }
+      },
+      {
+        "attributes": {
+          "name": "MET / JUP",
+          "pool_created_at": "2025-10-22T20:18:34Z",
+          "reserve_in_usd": "15887.2414",
+          "volume_usd": {
+            "h24": "1352.4185701368"
+          },
+          "price_change_percentage": {
+            "h24": "-1.84"
+          },
+          "fdv_usd": "1349532954.90511",
+          "market_cap_usd": "652861280.681734"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / SOL",
+          "pool_created_at": "2026-05-01T00:01:12Z",
+          "reserve_in_usd": "9420.0031",
+          "volume_usd": {
+            "h24": "1983.8327420172"
+          },
+          "price_change_percentage": {
+            "h24": "-0.73"
+          },
+          "fdv_usd": "1367791433.05398",
+          "market_cap_usd": "661694153.850366"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / PYTH 1%",
+          "pool_created_at": "2024-02-08T02:04:35Z",
+          "reserve_in_usd": "29764.467",
+          "volume_usd": {
+            "h24": "572.1313929079"
+          },
+          "price_change_percentage": {
+            "h24": "-1.68"
+          },
+          "fdv_usd": "1351381967.08977",
+          "market_cap_usd": "653755774.186679"
+        }
+      },
+      {
+        "attributes": {
+          "name": "JUP / USDC",
+          "pool_created_at": "2024-03-19T03:11:43Z",
+          "reserve_in_usd": "20410.6141",
+          "volume_usd": {
+            "h24": "584.2232945318"
+          },
+          "price_change_percentage": {
+            "h24": "0.27"
+          },
+          "fdv_usd": "1376833217.84941",
+          "market_cap_usd": "666068282.825684"
+        }
+      }
+    ]
+  },
+  "topHolders": {
+    "data": {
+      "attributes": {
+        "holders": [
+          {
+            "rank": 1,
+            "address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+            "label": null,
+            "percentage": "24.776"
+          },
+          {
+            "rank": 2,
+            "address": "61aq585V8cR2sZBeawJFt2NPqmN7zDi1sws4KLs5xHXV",
+            "label": null,
+            "percentage": "24.5238"
+          },
+          {
+            "rank": 3,
+            "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+            "label": null,
+            "percentage": "2.9284"
+          },
+          {
+            "rank": 4,
+            "address": "FVhQ3QHvXudWSdGix2sdcG47YmrmUxRhf3KCBmiKfekf",
+            "label": null,
+            "percentage": "2.5272"
+          },
+          {
+            "rank": 5,
+            "address": "6DByueU46di4eSLW19Q5dg3oCBGL4knENTtHqVxrWA3P",
+            "label": null,
+            "percentage": "2.3303"
+          },
+          {
+            "rank": 6,
+            "address": "Any5gL74oUQy9Psb3goym9STaYMau4CMrTkryS37T7iz",
+            "label": null,
+            "percentage": "1.8988"
+          },
+          {
+            "rank": 7,
+            "address": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
+            "label": null,
+            "percentage": "1.8418"
+          },
+          {
+            "rank": 8,
+            "address": "CPZmKkAhD2wv1Z21EUZvdH8ZeSD13geAnSfyVBwcW8XK",
+            "label": null,
+            "percentage": "1.5138"
+          },
+          {
+            "rank": 9,
+            "address": "6wsjaQTidXNqmPDw4st2yMtFmTk7yyBEox5SydFQeJe7",
+            "label": null,
+            "percentage": "1.376"
+          },
+          {
+            "rank": 10,
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "label": null,
+            "percentage": "0.9808"
+          }
+        ]
+      }
+    },
+    "unavailable": null
+  },
+  "price": {
+    "data": {
+      "attributes": {
+        "token_prices": {
+          "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": "0.1996563301788005"
+        }
+      }
+    }
+  },
+  "rpcMint": {
+    "result": {
+      "value": {
+        "data": {
+          "parsed": {
+            "info": {
+              "mintAuthority": null,
+              "freezeAuthority": null,
+              "supply": "6861485377286851",
+              "decimals": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "jupiterQuote": null
+}

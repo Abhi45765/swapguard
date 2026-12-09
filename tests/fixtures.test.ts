@@ -10,7 +10,7 @@ describe("fixtures", () => {
     for (const preset of presets) {
       const fixture = loadFixture(preset.mint);
       expect(fixture, preset.mint).not.toBeNull();
-      expect(fixture?.meta.dataMode).toBe("synthetic");
+      expect(fixture?.meta.dataMode).toBe(preset.synthetic ? "synthetic" : "recorded");
       const raw = JSON.parse(
         readFileSync(
           path.join(process.cwd(), "fixtures", `${preset.mint}.json`),
@@ -29,9 +29,9 @@ describe("fixtures", () => {
     expect(
       loadFixture("EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v")?.meta
         .dataMode,
-    ).toBe("synthetic");
+    ).toBe("recorded");
     expect(
       loadFixture("So11111111111111111111111111111111111111112")?.meta.dataMode,
-    ).toBe("synthetic");
+    ).toBe("recorded");
   });
 });
