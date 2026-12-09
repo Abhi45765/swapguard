@@ -30,19 +30,35 @@ type Preset = {
 const presetsPath = path.join(process.cwd(), "src", "data", "presets.json");
 const existing = JSON.parse(readFileSync(presetsPath, "utf8")) as Preset[];
 
-const mints = new Set<string>([MINTS.JUP, MINTS.BONK]);
-for (const query of ["JUP", "BONK", "USDC"]) {
+const BLUE_CHIPS = new Set<string>([
+  MINTS.JUP,
+  MINTS.BONK,
+  "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+  "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+]);
+const mints = new Set<string>(BLUE_CHIPS);
+for (const query of ["JUP", "BONK", "WIF", "JTO", "RAY"]) {
   const searched = await searchPools(query);
   for (const row of searched.data ?? []) {
     if (row.baseMint) mints.add(row.baseMint);
   }
 }
 const fresh = await getNewPools();
+const freshMints = new Set<string>();
 for (const row of fresh.data ?? []) {
-  if (row.baseMint) mints.add(row.baseMint);
+  if (row.baseMint) {
+    mints.add(row.baseMint);
+    freshMints.add(row.baseMint);
+  }
 }
 
-type Scored = Preset & { verdict: Preset["expected"] };
+type Scored = Preset & {
+  verdict: Preset["expected"];
+  concern: string;
+  failingCount: number;
+  fromNewPool: boolean;
+};
 
 const scored: Scored[] = [];
 for (const mint of mints) {
@@ -53,6 +69,9 @@ for (const mint of mints) {
     if (!assessment) continue;
     if (assessment.verdict === "INCONCLUSIVE") continue;
     const symbol = sanitizeTokenLabel(assessment.token.symbol) ?? mint.slice(0, 6);
+    const failing = assessment.checks.filter(
+      (item) => item.status === "BLOCK" || item.status === "WARN",
+    );
     scored.push({
       id: assessment.verdict.toLowerCase(),
       label: `${symbol} recorded from CoinGecko`,
@@ -62,18 +81,43 @@ for (const mint of mints) {
       query: `Can I safely swap 500 USDC into ${symbol}?`,
       expected: assessment.verdict,
       verdict: assessment.verdict,
+      concern: failing[0]?.display ?? "checks stayed inside policy",
+      failingCount: failing.length,
+      fromNewPool: freshMints.has(mint),
     });
-    console.log(`${assessment.verdict}\t${symbol}\t${mint}`);
+    console.log(`${assessment.verdict}\t${symbol}\t${mint}\t${failing.map((item) => item.id).join(",")}`);
   } catch (error) {
     const reason = error instanceof Error ? error.message : "failed";
     console.log(`skip ${mint}: ${reason}`);
   }
 }
 
+function looksLikeStable(symbol: string): boolean {
+  const text = symbol.toUpperCase();
+  return (
+    text.includes("USD") ||
+    text.includes("USDC") ||
+    text.includes("USDT") ||
+    text === "SOL"
+  );
+}
+
 function pick(verdict: Preset["expected"]): Preset | null {
-  const rows = scored.filter((row) => row.verdict === verdict);
-  if (rows.length === 0) return null;
-  return rows[0] ?? null;
+  const rows = scored.filter(
+    (row) => row.verdict === verdict && !looksLikeStable(row.symbol),
+  );
+  if (verdict === "ALLOW") {
+    return rows.find((row) => BLUE_CHIPS.has(row.mint)) ?? null;
+  }
+  if (verdict === "WARN") {
+    const mid = (row: Scored) =>
+      !BLUE_CHIPS.has(row.mint) &&
+      !row.fromNewPool &&
+      row.failingCount === 1 &&
+      !row.symbol.toUpperCase().includes("SOL");
+    return rows.find(mid) ?? rows.find((row) => !BLUE_CHIPS.has(row.mint) && row.failingCount === 1) ?? null;
+  }
+  return rows.find((row) => row.fromNewPool && !BLUE_CHIPS.has(row.mint)) ?? null;
 }
 
 const next: Preset[] = [];

@@ -10,7 +10,8 @@ describe("fixtures", () => {
     for (const preset of presets) {
       const fixture = loadFixture(preset.mint);
       expect(fixture, preset.mint).not.toBeNull();
-      expect(fixture?.meta.dataMode).toBe(preset.synthetic ? "synthetic" : "recorded");
+      const synthetic = "synthetic" in preset && preset.synthetic === true;
+      expect(fixture?.meta.dataMode).toBe(synthetic ? "synthetic" : "recorded");
       const raw = JSON.parse(
         readFileSync(
           path.join(process.cwd(), "fixtures", `${preset.mint}.json`),

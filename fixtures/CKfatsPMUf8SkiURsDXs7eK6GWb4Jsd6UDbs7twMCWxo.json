@@ -1,0 +1,427 @@
+{
+  "meta": {
+    "dataMode": "recorded",
+    "recordedAt": "2026-12-09T08:05:50.921Z",
+    "label": "Recorded snapshot of real CoinGecko/Solana data"
+  },
+  "tokenInfo": {
+    "data": {
+      "attributes": {
+        "address": "CKfatsPMUf8SkiURsDXs7eK6GWb4Jsd6UDbs7twMCWxo",
+        "name": "BonkEarn",
+        "symbol": "BERN",
+        "coingecko_coin_id": "bonkearn",
+        "gt_score": 70.9090909090909,
+        "gt_verified": true,
+        "holders": {
+          "count": 57989,
+          "distribution_percentage": {
+            "top_10": 46.0767
+          }
+        },
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown"
+      }
+    }
+  },
+  "pools": {
+    "data": [
+      {
+        "attributes": {
+          "name": "BERN / SOL",
+          "pool_created_at": "2024-02-20T10:08:03Z",
+          "reserve_in_usd": "239688.1476",
+          "volume_usd": {
+            "h24": "99.7590483865"
+          },
+          "price_change_percentage": {
+            "h24": "-0.79"
+          },
+          "fdv_usd": "661639.389549106",
+          "market_cap_usd": "661639.389549106"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / USDC",
+          "pool_created_at": "2024-11-19T22:06:00Z",
+          "reserve_in_usd": "3145.887",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "16268721.6731857",
+          "market_cap_usd": "15835753.7855951"
+        }
+      },
+      {
+        "attributes": {
+          "name": "TOKE / BERN",
+          "pool_created_at": "2024-08-28T02:22:39Z",
+          "reserve_in_usd": "2359.9654",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "1680314.20932187",
+          "market_cap_usd": "1680314.20932187"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / SOL",
+          "pool_created_at": "2024-02-20T10:08:03Z",
+          "reserve_in_usd": "502.937",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "586274.072273451",
+          "market_cap_usd": "586274.072280867"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / USDC",
+          "pool_created_at": "2024-11-22T03:57:33Z",
+          "reserve_in_usd": "1334.3185",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "2720930.87032179",
+          "market_cap_usd": "2690907.29703445"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / SOL",
+          "pool_created_at": "2024-02-20T10:08:03Z",
+          "reserve_in_usd": "77.1686",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "765556.160982038",
+          "market_cap_usd": "765556.160982038"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / Bonk",
+          "pool_created_at": "2024-02-20T10:08:03Z",
+          "reserve_in_usd": "69.4009",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "743021.887393416",
+          "market_cap_usd": "743021.902302803"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / JitoSOL",
+          "pool_created_at": "2025-02-07T21:25:03Z",
+          "reserve_in_usd": "162.3798",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "1642398.44501052",
+          "market_cap_usd": "1606687.62722347"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / SOL",
+          "pool_created_at": "2025-04-27T21:50:04Z",
+          "reserve_in_usd": "58.6626",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "758095.570388839",
+          "market_cap_usd": "758095.570388839"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / USDC",
+          "pool_created_at": "2024-02-20T10:08:03Z",
+          "reserve_in_usd": "53.468",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "759906.731390295",
+          "market_cap_usd": "759906.731390464"
+        }
+      },
+      {
+        "attributes": {
+          "name": "SEND / BERN",
+          "pool_created_at": "2024-11-06T17:42:22Z",
+          "reserve_in_usd": "75.4586",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "1198348.43717972",
+          "market_cap_usd": "1198348.43717972"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / SOL",
+          "pool_created_at": "2025-02-07T21:23:58Z",
+          "reserve_in_usd": "102.6938",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "1693388.83340807",
+          "market_cap_usd": "0"
+        }
+      },
+      {
+        "attributes": {
+          "name": "USDC / BERN",
+          "pool_created_at": "2024-02-20T10:08:03Z",
+          "reserve_in_usd": "32.8525",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "755037.906439048",
+          "market_cap_usd": "755037.906439048"
+        }
+      },
+      {
+        "attributes": {
+          "name": "ALT / BERN",
+          "pool_created_at": "2025-02-17T05:54:00Z",
+          "reserve_in_usd": "27.0972",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "654717.958897487",
+          "market_cap_usd": "654717.958897487"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / Bonk",
+          "pool_created_at": "2024-11-18T11:28:00Z",
+          "reserve_in_usd": "96.1483",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "7737795.35301089",
+          "market_cap_usd": "7531865.41113206"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / USD1",
+          "pool_created_at": "2026-08-25T21:52:01Z",
+          "reserve_in_usd": "15.823",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "764577.908183744",
+          "market_cap_usd": "764577.908183744"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / SOL",
+          "pool_created_at": "2026-08-25T21:55:44Z",
+          "reserve_in_usd": "13.6902",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "826124.269676965",
+          "market_cap_usd": "826124.269679768"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / USD",
+          "pool_created_at": "2025-07-30T11:23:21Z",
+          "reserve_in_usd": "9.976",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "733869.876505509",
+          "market_cap_usd": "733879.014747843"
+        }
+      },
+      {
+        "attributes": {
+          "name": "BERN / FOOD",
+          "pool_created_at": "2024-02-20T10:08:03Z",
+          "reserve_in_usd": "4.4364",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "838939.295474619",
+          "market_cap_usd": "838939.295474619"
+        }
+      },
+      {
+        "attributes": {
+          "name": "wat / BERN",
+          "pool_created_at": "2024-10-04T17:01:01Z",
+          "reserve_in_usd": "6.8857",
+          "volume_usd": {
+            "h24": "0"
+          },
+          "price_change_percentage": {
+            "h24": "0"
+          },
+          "fdv_usd": "14961151.6992767",
+          "market_cap_usd": "14961151.6992767"
+        }
+      }
+    ]
+  },
+  "topHolders": {
+    "data": {
+      "attributes": {
+        "holders": [
+          {
+            "rank": 1,
+            "address": "GZHYAsikiCAAeMzJ6wX2oUx8Z9eh78wKUA9WyabB53tB",
+            "label": null,
+            "percentage": "18.8963"
+          },
+          {
+            "rank": 2,
+            "address": "9AhKqLR67hwapvG8SA2JFXaCshXc9nALJjpKaHZrsbkw",
+            "label": null,
+            "percentage": "6.2329"
+          },
+          {
+            "rank": 3,
+            "address": "8wUEF4ewdQfhZRFY1D4e4MhdMcaHHNhA2Yt8cFxJYhYa",
+            "label": null,
+            "percentage": "4.2442"
+          },
+          {
+            "rank": 4,
+            "address": "FJLTsxv8PrkwLboZv3PxneDcEzyhqYkcd6w2SyWAgofV",
+            "label": null,
+            "percentage": "3.8964"
+          },
+          {
+            "rank": 5,
+            "address": "AZRMSXfBrGwpWHLC2ZPnbs4YdGD5ezvS1eAyDyRWt1E2",
+            "label": null,
+            "percentage": "3.4289"
+          },
+          {
+            "rank": 6,
+            "address": "D1WNEVJPq3DB73MJ7ZmdruCyEHVgkMHJFjpNMhZhUJTR",
+            "label": null,
+            "percentage": "3.1424"
+          },
+          {
+            "rank": 7,
+            "address": "2bQmqJ9CE3ubLKm1EHx6Mcv8wSMUTVuJBUiGg9G8qX6L",
+            "label": null,
+            "percentage": "1.9625"
+          },
+          {
+            "rank": 8,
+            "address": "7cUR5VSsKffPEyrh4SsRoZRWRmwseepcpqZf9ZvZdVTA",
+            "label": null,
+            "percentage": "1.8488"
+          },
+          {
+            "rank": 9,
+            "address": "BJHmPNWypFajUSiYUoAySc83aAUbJRrJQUFcqiXk2kbc",
+            "label": null,
+            "percentage": "1.3596"
+          },
+          {
+            "rank": 10,
+            "address": "B4FbM6p5N2UmijMjuFZsAGAYspQn1u8zddeddumzgRyy",
+            "label": null,
+            "percentage": "1.0647"
+          }
+        ]
+      }
+    },
+    "unavailable": null
+  },
+  "price": {
+    "data": {
+      "attributes": {
+        "token_prices": {
+          "CKfatsPMUf8SkiURsDXs7eK6GWb4Jsd6UDbs7twMCWxo": "0.0007017208828639697"
+        }
+      }
+    }
+  },
+  "rpcMint": {
+    "result": {
+      "value": {
+        "data": {
+          "parsed": {
+            "info": {
+              "mintAuthority": null,
+              "freezeAuthority": null,
+              "supply": "94288114501417",
+              "decimals": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "jupiterQuote": null
+}

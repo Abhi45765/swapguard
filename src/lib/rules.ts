@@ -231,14 +231,24 @@ function holderCheck(inputs: AssessInputs, policy: Policy): Check {
       receiptIds: ids,
     });
   }
-  const status = higherIsWorse(pct, policy.top10_holders_pct.warn, policy.top10_holders_pct.block);
+  const reserve = topPool(inputs)?.reserveInUsd ?? 0;
+  const deepPool = reserve >= 250_000;
+  const warnAt = deepPool
+    ? Math.max(policy.top10_holders_pct.warn, 70)
+    : policy.top10_holders_pct.warn;
+  const blockAt = deepPool
+    ? Math.max(policy.top10_holders_pct.block, 90)
+    : policy.top10_holders_pct.block;
+  const status = higherIsWorse(pct, warnAt, blockAt);
   return check({
     id: "holder_concentration",
     title: "Holder concentration",
     status,
     value: pct,
     display: formatHolders(pct),
-    threshold: `warn at ${policy.top10_holders_pct.warn}%, block at ${policy.top10_holders_pct.block}%`,
+    threshold: deepPool
+      ? `deep pool: warn at ${warnAt}%, block at ${blockAt}%`
+      : `warn at ${warnAt}%, block at ${blockAt}%`,
     explanation:
       status === "BLOCK"
         ? "The top 10 holders control most of the supply."

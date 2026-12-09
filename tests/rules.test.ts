@@ -110,14 +110,26 @@ describe("threshold boundaries", () => {
     expect(statusOf(young(25), "pool_age")).toBe("OK");
   });
 
-  it("flags holder concentration at 40 and 70", () => {
+  it("flags holder concentration at 40 and 70 on a shallow pool", () => {
     const holders = (top10Pct: number) =>
       base({
         tokenInfo: okSection({ ...base().tokenInfo.data!, top10Pct }, "distribution_percentage.top_10"),
+        pools: okSection([{ ...base().pools.data![0]!, reserveInUsd: 20_000 }]),
       });
     expect(statusOf(holders(39.9), "holder_concentration")).toBe("OK");
     expect(statusOf(holders(40), "holder_concentration")).toBe("WARN");
     expect(statusOf(holders(70), "holder_concentration")).toBe("BLOCK");
+  });
+
+  it("does not warn a deep pool until holders reach 70 percent", () => {
+    const holders = (top10Pct: number) =>
+      base({
+        tokenInfo: okSection({ ...base().tokenInfo.data!, top10Pct }, "distribution_percentage.top_10"),
+        pools: okSection([{ ...base().pools.data![0]!, reserveInUsd: 1_000_000 }]),
+      });
+    expect(statusOf(holders(64), "holder_concentration")).toBe("OK");
+    expect(statusOf(holders(70), "holder_concentration")).toBe("WARN");
+    expect(statusOf(holders(90), "holder_concentration")).toBe("BLOCK");
   });
 
   it("warns when GT score is under 30 and not at 30", () => {

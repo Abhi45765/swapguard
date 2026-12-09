@@ -1,30 +1,29 @@
 [
   {
     "id": "allow",
-    "label": "Healthy synthetic token",
-    "symbol": "SAFEX",
-    "mint": "7SAFExK1vN2mPqR4sT6uVwXyZ3aBcDeFgHiJkLmNoPqR",
-    "sizeUsd": 500,
-    "query": "Can I safely swap 500 USDC into SAFEX?",
-    "expected": "ALLOW",
-    "synthetic": true
-  },
-  {
-    "id": "warn",
     "label": "JUP recorded from CoinGecko",
     "symbol": "JUP",
     "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
     "sizeUsd": 500,
     "query": "Can I safely swap 500 USDC into JUP?",
+    "expected": "ALLOW"
+  },
+  {
+    "id": "warn",
+    "label": "BERN recorded from CoinGecko",
+    "symbol": "BERN",
+    "mint": "CKfatsPMUf8SkiURsDXs7eK6GWb4Jsd6UDbs7twMCWxo",
+    "sizeUsd": 500,
+    "query": "Can I safely swap 500 USDC into BERN?",
     "expected": "WARN"
   },
   {
     "id": "block",
-    "label": "JupUSD recorded from CoinGecko",
-    "symbol": "JupUSD",
-    "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+    "label": "INUX recorded from CoinGecko",
+    "symbol": "INUX",
+    "mint": "CJCHhHyYLhbKY4PZA9LEDbahyMNV9yWSk14wD13fpump",
     "sizeUsd": 500,
-    "query": "Can I safely swap 500 USDC into JupUSD?",
+    "query": "Can I safely swap 500 USDC into INUX?",
     "expected": "BLOCK"
   }
 ]

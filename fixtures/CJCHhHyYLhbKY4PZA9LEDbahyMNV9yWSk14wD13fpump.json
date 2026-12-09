@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "dataMode": "recorded",
+    "recordedAt": "2026-12-09T08:05:50.921Z",
+    "label": "Recorded snapshot of real CoinGecko/Solana data"
+  },
+  "tokenInfo": {
+    "data": {
+      "attributes": {
+        "address": "CJCHhHyYLhbKY4PZA9LEDbahyMNV9yWSk14wD13fpump",
+        "name": "Alien Shiba Inux",
+        "symbol": "INUX",
+        "coingecko_coin_id": null,
+        "gt_score": 19.74025974025974,
+        "gt_verified": false,
+        "holders": {
+          "count": null,
+          "distribution_percentage": {
+            "top_10": null
+          }
+        },
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown"
+      }
+    }
+  },
+  "pools": {
+    "data": [
+      {
+        "attributes": {
+          "name": "INUX / SOL",
+          "pool_created_at": "2026-12-09T08:03:48Z",
+          "reserve_in_usd": "238.0544",
+          "volume_usd": {
+            "h24": "424.0902157227"
+          },
+          "price_change_percentage": {
+            "h24": "-70.68"
+          },
+          "fdv_usd": "1018.8778914",
+          "market_cap_usd": null
+        }
+      }
+    ]
+  },
+  "topHolders": {
+    "data": {
+      "attributes": {
+        "holders": []
+      }
+    },
+    "unavailable": null
+  },
+  "price": {
+    "data": {
+      "attributes": {
+        "token_prices": {
+          "CJCHhHyYLhbKY4PZA9LEDbahyMNV9yWSk14wD13fpump": "2.18401277961577e-7"
+        }
+      }
+    }
+  },
+  "rpcMint": {
+    "result": {
+      "value": {
+        "data": {
+          "parsed": {
+            "info": {
+              "mintAuthority": null,
+              "freezeAuthority": null,
+              "supply": "2000000000000000",
+              "decimals": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "jupiterQuote": null
+}

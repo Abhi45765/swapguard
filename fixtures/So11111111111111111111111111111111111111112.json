@@ -1,7 +1,7 @@
 {
   "meta": {
     "dataMode": "recorded",
-    "recordedAt": "2026-12-09T07:52:24.946Z",
+    "recordedAt": "2026-12-09T08:05:50.921Z",
     "label": "Recorded snapshot of real CoinGecko/Solana data"
   },
   "tokenInfo": {
@@ -31,7 +31,7 @@
         "attributes": {
           "name": "MONERO / SOL",
           "pool_created_at": "2026-12-05T21:51:01Z",
-          "reserve_in_usd": "1916254810.9689",
+          "reserve_in_usd": "1919351027.4922",
           "volume_usd": {
             "h24": "3423500.09075383"
           },
@@ -39,14 +39,14 @@
             "h24": "-0.13"
           },
           "fdv_usd": "837055935.090327",
-          "market_cap_usd": "837283191.37641"
+          "market_cap_usd": "836891900.353159"
         }
       },
       {
         "attributes": {
           "name": "MONERO / SOL",
           "pool_created_at": "2026-12-08T21:16:06Z",
-          "reserve_in_usd": "1917204554.7021",
+          "reserve_in_usd": "1919347360.1387",
           "volume_usd": {
             "h24": "3124841.62151421"
           },
@@ -54,14 +54,14 @@
             "h24": "-1.11"
           },
           "fdv_usd": "822599098.29719",
-          "market_cap_usd": "822822429.628081"
+          "market_cap_usd": "822437896.612539"
         }
       },
       {
         "attributes": {
           "name": "MONERO / SOL",
           "pool_created_at": "2026-12-08T11:16:08Z",
-          "reserve_in_usd": "1006853534.5291",
+          "reserve_in_usd": "1005618254.7626",
           "volume_usd": {
             "h24": "4183638.61586249"
           },
@@ -69,59 +69,59 @@
             "h24": "-0.43"
           },
           "fdv_usd": "831756857.157789",
-          "market_cap_usd": "831982674.77207"
+          "market_cap_usd": "831593860.861207"
         }
       },
       {
         "attributes": {
           "name": "SOL / USDC",
           "pool_created_at": "2026-05-01T00:00:06Z",
-          "reserve_in_usd": "14802408.1481",
+          "reserve_in_usd": "14762806.7276",
           "volume_usd": {
-            "h24": "68955834.1153854"
+            "h24": "69066249.2528081"
           },
           "price_change_percentage": {
-            "h24": "1.56"
+            "h24": "1.34"
           },
-          "fdv_usd": "836210104.737759",
-          "market_cap_usd": "836437131.385347"
+          "fdv_usd": "834406276.90177",
+          "market_cap_usd": "834242761.408259"
         }
       },
       {
         "attributes": {
           "name": "MONERO / SOL",
           "pool_created_at": "2026-12-08T07:21:22Z",
-          "reserve_in_usd": "952952544.81",
+          "reserve_in_usd": "954017632.9816",
           "volume_usd": {
-            "h24": "974690.997481673"
+            "h24": "974684.848666491"
           },
           "price_change_percentage": {
-            "h24": "1.07"
+            "h24": "1.31"
           },
           "fdv_usd": "834234447.320416",
-          "market_cap_usd": "834460937.587401"
+          "market_cap_usd": "834070965.499708"
         }
       },
       {
         "attributes": {
           "name": "MONERO / SOL",
           "pool_created_at": "2026-12-07T19:03:15Z",
-          "reserve_in_usd": "1856662697.7142",
+          "reserve_in_usd": "1860354578.2504",
           "volume_usd": {
-            "h24": "437264.436143957"
+            "h24": "411466.476492222"
           },
           "price_change_percentage": {
-            "h24": "1.29"
+            "h24": "0.3"
           },
           "fdv_usd": "836617680.296643",
-          "market_cap_usd": "836844817.598853"
+          "market_cap_usd": "836453731.442636"
         }
       },
       {
         "attributes": {
           "name": "ETCHY / SOL",
           "pool_created_at": "2026-12-08T19:25:33Z",
-          "reserve_in_usd": "126580544.2242",
+          "reserve_in_usd": "126548659.0355",
           "volume_usd": {
             "h24": "1568170.43173478"
           },
@@ -129,29 +129,29 @@
             "h24": "-0.24"
           },
           "fdv_usd": "836532924.943905",
-          "market_cap_usd": "836760039.235483"
+          "market_cap_usd": "836368992.69909"
         }
       },
       {
         "attributes": {
           "name": "SOL / USDC",
           "pool_created_at": "2026-05-01T00:00:06Z",
-          "reserve_in_usd": "2669143.6603",
+          "reserve_in_usd": "2662095.1932",
           "volume_usd": {
-            "h24": "38161966.1473036"
+            "h24": "38015380.260916"
           },
           "price_change_percentage": {
-            "h24": "1.07"
+            "h24": "1.08"
           },
-          "fdv_usd": "837300153.931423",
-          "market_cap_usd": "837527476.521638"
+          "fdv_usd": "834708068.368379",
+          "market_cap_usd": "834544493.733916"
         }
       },
       {
         "attributes": {
           "name": "USOV / SOL",
           "pool_created_at": "2026-12-08T04:20:30Z",
-          "reserve_in_usd": "126690626.9035",
+          "reserve_in_usd": "126474384.4392",
           "volume_usd": {
             "h24": "571551.343607652"
           },
@@ -159,29 +159,29 @@
             "h24": "-0.85"
           },
           "fdv_usd": "823427357.195211",
-          "market_cap_usd": "823650913.394039"
+          "market_cap_usd": "823265993.199745"
         }
       },
       {
         "attributes": {
           "name": "SOL / USDC",
           "pool_created_at": "2026-05-01T00:00:00Z",
-          "reserve_in_usd": "5112033.7205",
+          "reserve_in_usd": "5098071.8434",
           "volume_usd": {
-            "h24": "13684863.0349475"
+            "h24": "13670227.4003008"
           },
           "price_change_percentage": {
-            "h24": "1.56"
+            "h24": "1.08"
           },
-          "fdv_usd": "836210104.737759",
-          "market_cap_usd": "836437131.385347"
+          "fdv_usd": "834406276.90177",
+          "market_cap_usd": "834242761.408259"
         }
       },
       {
         "attributes": {
           "name": "STRN / SOL",
           "pool_created_at": "2026-12-08T23:50:15Z",
-          "reserve_in_usd": "4177214.2751",
+          "reserve_in_usd": "4177415.8683",
           "volume_usd": {
             "h24": "15443083.9400911"
           },
@@ -189,59 +189,59 @@
             "h24": "0.89"
           },
           "fdv_usd": "837418426.450051",
-          "market_cap_usd": "837645781.150632"
+          "market_cap_usd": "837254320.6768"
         }
       },
       {
         "attributes": {
           "name": "WETH / SOL",
           "pool_created_at": "2026-05-01T00:00:04Z",
-          "reserve_in_usd": "3530972.1264",
+          "reserve_in_usd": "3523908.2868",
           "volume_usd": {
-            "h24": "9972708.38423737"
+            "h24": "9950241.8961593"
           },
           "price_change_percentage": {
-            "h24": "1.06"
+            "h24": "0.95"
           },
-          "fdv_usd": "836285203.984714",
-          "market_cap_usd": "836512251.021353"
+          "fdv_usd": "835397889.610705",
+          "market_cap_usd": "835234179.79454"
         }
       },
       {
         "attributes": {
           "name": "ZEC / SOL",
           "pool_created_at": "2026-05-09T02:35:31Z",
-          "reserve_in_usd": "2891841.8237",
+          "reserve_in_usd": "2876538.5469",
           "volume_usd": {
-            "h24": "7161280.48219548"
+            "h24": "7184512.53000552"
           },
           "price_change_percentage": {
-            "h24": "1.31"
+            "h24": "1.36"
           },
-          "fdv_usd": "836203511.727583",
-          "market_cap_usd": "836430536.585204"
+          "fdv_usd": "834345458.653785",
+          "market_cap_usd": "834181955.078599"
         }
       },
       {
         "attributes": {
           "name": "SOL / USDC",
           "pool_created_at": "2026-05-01T00:00:00Z",
-          "reserve_in_usd": "9707651.265",
+          "reserve_in_usd": "9701805.1514",
           "volume_usd": {
-            "h24": "2003293.19860109"
+            "h24": "2009415.96832538"
           },
           "price_change_percentage": {
-            "h24": "1.05"
+            "h24": "1.33"
           },
-          "fdv_usd": "836208391.684343",
-          "market_cap_usd": "836435417.866847"
+          "fdv_usd": "834345458.654216",
+          "market_cap_usd": "834181955.07903"
         }
       },
       {
         "attributes": {
           "name": "IOTA / SOL",
           "pool_created_at": "2026-12-08T12:28:51Z",
-          "reserve_in_usd": "12295264.4904",
+          "reserve_in_usd": "12309006.5606",
           "volume_usd": {
             "h24": "1359744.31751619"
           },
@@ -249,14 +249,14 @@
             "h24": "-1.3"
           },
           "fdv_usd": "826799862.035955",
-          "market_cap_usd": "827024333.852119"
+          "market_cap_usd": "826637837.143264"
         }
       },
       {
         "attributes": {
           "name": "NIGHT / SOL",
           "pool_created_at": "2026-12-05T13:29:23Z",
-          "reserve_in_usd": "12287110.1906",
+          "reserve_in_usd": "12306963.2672",
           "volume_usd": {
             "h24": "986204.827386571"
           },
@@ -264,29 +264,29 @@
             "h24": "0.77"
           },
           "fdv_usd": "834664962.869787",
-          "market_cap_usd": "834891570.019481"
+          "market_cap_usd": "834501396.682549"
         }
       },
       {
         "attributes": {
           "name": "cbBTC / SOL",
           "pool_created_at": "2026-05-01T00:00:39Z",
-          "reserve_in_usd": "3922947.2717",
+          "reserve_in_usd": "3915367.2981",
           "volume_usd": {
-            "h24": "2843982.62103721"
+            "h24": "2865377.53097482"
           },
           "price_change_percentage": {
-            "h24": "1.3"
+            "h24": "1.32"
           },
-          "fdv_usd": "836210104.73738",
-          "market_cap_usd": "836437131.384969"
+          "fdv_usd": "834345458.653785",
+          "market_cap_usd": "834181955.078599"
         }
       },
       {
         "attributes": {
           "name": "XPL / SOL",
           "pool_created_at": "2026-12-08T08:31:38Z",
-          "reserve_in_usd": "12334373.595",
+          "reserve_in_usd": "12305623.455",
           "volume_usd": {
             "h24": "772258.944634673"
           },
@@ -294,37 +294,37 @@
             "h24": "0.62"
           },
           "fdv_usd": "828616649.0811",
-          "market_cap_usd": "828841614.145396"
+          "market_cap_usd": "828454268.159411"
         }
       },
       {
         "attributes": {
           "name": "SOL / USDC",
           "pool_created_at": "2026-05-01T00:00:06Z",
-          "reserve_in_usd": "2216288.554",
+          "reserve_in_usd": "2208101.7752",
           "volume_usd": {
-            "h24": "3931410.32691605"
+            "h24": "3934473.31376388"
           },
           "price_change_percentage": {
-            "h24": "1.11"
+            "h24": "0.96"
           },
-          "fdv_usd": "837139444.532548",
-          "market_cap_usd": "837366723.491005"
+          "fdv_usd": "834647783.339236",
+          "market_cap_usd": "834484220.518607"
         }
       },
       {
         "attributes": {
           "name": "WBTC / SOL",
           "pool_created_at": "2026-05-01T00:00:02Z",
-          "reserve_in_usd": "1231601.5182",
+          "reserve_in_usd": "1262632.3541",
           "volume_usd": {
-            "h24": "5948593.78194051"
+            "h24": "5965277.40228971"
           },
           "price_change_percentage": {
-            "h24": "1.56"
+            "h24": "1.33"
           },
-          "fdv_usd": "835799830.9238",
-          "market_cap_usd": "836026746.184205"
+          "fdv_usd": "834348880.935187",
+          "market_cap_usd": "834185376.689349"
         }
       }
     ]
