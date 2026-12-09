@@ -93,6 +93,33 @@ export function templateExplanation(assessment: Assessment): string {
   return buildFacts(assessment).join(" ");
 }
 
+export function decisionReason(assessment: Assessment): {
+  text: string;
+  receiptIds: string[];
+} {
+  const failing = assessment.checks.filter(
+    (item) => item.status === "BLOCK" || item.status === "WARN",
+  );
+  const top = failing.slice(0, 3);
+  const bits = top.map((item) => item.display.replace(/\.$/, ""));
+  let text: string;
+  if (assessment.verdict === "INCONCLUSIVE") {
+    text = "INCONCLUSIVE: do not trade on this";
+  } else if (bits.length === 0) {
+    text = `${assessment.verdict}: the checks that ran stayed inside policy`;
+  } else {
+    text = `${assessment.verdict}: ${bits.join(" and ")}`;
+  }
+  const facts = buildFacts(assessment);
+  if (!verifyNumbers(text, facts).numbersVerified) {
+    text = `${assessment.verdict}: see the evidence receipt`;
+  }
+  return {
+    text,
+    receiptIds: top.flatMap((item) => item.receiptIds),
+  };
+}
+
 export async function explainAssessment(
   assessment: Assessment,
   llm: ((prompt: string) => Promise<string | null>) | null,

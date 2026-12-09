@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "dataMode": "synthetic",
+    "label": "Synthetic newest Solana pools for the watcher. Not live market data."
+  },
+  "data": [
+    {
+      "id": "solana_safex_usdc",
+      "type": "pool",
+      "attributes": {
+        "name": "SAFEX / USDC",
+        "pool_created_at": "2026-01-01T00:00:00.000Z",
+        "reserve_in_usd": "250000"
+      },
+      "relationships": {
+        "base_token": { "data": { "id": "solana_7SAFExK1vN2mPqR4sT6uVwXyZ3aBcDeFgHiJkLmNoPqR" } },
+        "quote_token": { "data": { "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" } },
+        "network": { "data": { "id": "solana" } }
+      }
+    },
+    {
+      "id": "solana_thinx_usdc",
+      "type": "pool",
+      "attributes": {
+        "name": "THINX / USDC",
+        "pool_created_at": "2026-01-01T01:00:00.000Z",
+        "reserve_in_usd": "40000"
+      },
+      "relationships": {
+        "base_token": { "data": { "id": "solana_8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV" } },
+        "quote_token": { "data": { "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" } },
+        "network": { "data": { "id": "solana" } }
+      }
+    },
+    {
+      "id": "solana_rugx_usdc",
+      "type": "pool",
+      "attributes": {
+        "name": "RUGX / USDC",
+        "pool_created_at": "2026-01-01T02:00:00.000Z",
+        "reserve_in_usd": "8000"
+      },
+      "relationships": {
+        "base_token": { "data": { "id": "solana_9RUGXyN3xQ4oRsT6uV8wXyZaB5cDeFgHiJkMnPqRsTvW" } },
+        "quote_token": { "data": { "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" } },
+        "network": { "data": { "id": "solana" } }
+      }
+    },
+    {
+      "id": "solana_safex_usdc_dup",
+      "type": "pool",
+      "attributes": {
+        "name": "SAFEX / USDC",
+        "pool_created_at": "2026-01-01T03:00:00.000Z",
+        "reserve_in_usd": "1000"
+      },
+      "relationships": {
+        "base_token": { "data": { "id": "solana_7SAFExK1vN2mPqR4sT6uVwXyZ3aBcDeFgHiJkLmNoPqR" } },
+        "quote_token": { "data": { "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" } },
+        "network": { "data": { "id": "solana" } }
+      }
+    },
+    {
+      "id": "solana_usdc_sol",
+      "type": "pool",
+      "attributes": {
+        "name": "USDC / SOL",
+        "pool_created_at": "2026-01-01T04:00:00.000Z",
+        "reserve_in_usd": "9000000"
+      },
+      "relationships": {
+        "base_token": { "data": { "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" } },
+        "quote_token": { "data": { "id": "solana_So11111111111111111111111111111111111111112" } },
+        "network": { "data": { "id": "solana" } }
+      }
+    }
+  ],
+  "included": [
+    {
+      "id": "solana_7SAFExK1vN2mPqR4sT6uVwXyZ3aBcDeFgHiJkLmNoPqR",
+      "type": "token",
+      "attributes": { "address": "7SAFExK1vN2mPqR4sT6uVwXyZ3aBcDeFgHiJkLmNoPqR" }
+    },
+    {
+      "id": "solana_8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
+      "type": "token",
+      "attributes": { "address": "8TH1NxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV" }
+    },
+    {
+      "id": "solana_9RUGXyN3xQ4oRsT6uV8wXyZaB5cDeFgHiJkMnPqRsTvW",
+      "type": "token",
+      "attributes": { "address": "9RUGXyN3xQ4oRsT6uV8wXyZaB5cDeFgHiJkMnPqRsTvW" }
+    },
+    {
+      "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "type": "token",
+      "attributes": { "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" }
+    },
+    {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token",
+      "attributes": { "address": "So11111111111111111111111111111111111111112" }
+    }
+  ]
+}

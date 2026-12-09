@@ -57,7 +57,7 @@ Query params: `query` (pool address, token name, symbol, or token address), opti
 
 https://docs.coingecko.com/reference/latest-pools-network.md
 
-Newest pools on that network (docs: created within the past 48 hours). Same pool shape. The context path is correct.
+Newest pools on that network (docs: created within the past 48 hours). Same pool shape: `attributes.name`, `attributes.pool_created_at`, `attributes.reserve_in_usd`, and `relationships.base_token` / `quote_token` (addresses via `included[].attributes.address` when `include=base_token,quote_token`). The context path is correct. The watcher calls this in live mode. Mock mode reads `fixtures/new_pools.json`, which is labelled synthetic.
 
 ## Solana RPC
 

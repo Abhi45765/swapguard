@@ -13,3 +13,11 @@ npm run dev
 ```
 
 On Windows PowerShell, copy the example env with `Copy-Item .env.example .env.local`. Leave `DATA_MODE=mock` to run on labelled synthetic fixtures with no network calls. Open http://localhost:3000.
+
+## Autonomous mode
+
+SwapGuard can watch new Solana pools without anyone typing a question. `npm run watch` checks the newest pools every `WATCH_INTERVAL_MINUTES` (default 5). `npm run watch:once` checks once. For each new pool it skips SOL, USDC, and USDT, then runs the same safety checks as the chat agent for a 500 USDC trade and records ALLOW, WARN, BLOCK, or INCONCLUSIVE with the evidence receipts. It never signs or sends a transaction.
+
+Each cycle is appended as one JSON line in `data/watch-log.jsonl` on this computer (that file is not committed). On Vercel the disk is read-only, so the file write is skipped and the last report stays in memory. `POST /api/watch/run` runs one cycle (at most once a minute; in live mode send header `x-watch-secret` when `WATCH_SECRET` is set). `GET /api/watch/latest` returns the last report.
+
+Other agents can call `POST /api/guard` with a mint and an amount before they swap. `allow` is true only when the verdict is ALLOW. See `docs/AGENT_INTEGRATION.md`. Live watching needs a CoinGecko API key. Mock mode uses the labelled synthetic fixture and needs no key.

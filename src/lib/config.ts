@@ -66,6 +66,7 @@ const SECRET_ENV = [
   "COINGECKO_API_KEY",
   "JUPITER_API_KEY",
   "LLM_API_KEY",
+  "WATCH_SECRET",
 ] as const;
 
 export function redact(text: string): string {

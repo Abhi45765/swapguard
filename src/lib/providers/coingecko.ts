@@ -1,4 +1,4 @@
-import { readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { getConfig } from "@/lib/config";
 import { loadFixture, type FixtureFile } from "@/lib/fixtures";
@@ -516,8 +516,26 @@ export async function searchPools(
 export async function getNewPools(): Promise<ProviderPayload<PoolRow[]>> {
   const endpoint =
     "/onchain/networks/solana/new_pools?include=base_token,quote_token";
+  const docsUrl = "https://docs.coingecko.com/reference/latest-pools-network";
   if (getConfig().dataMode === "mock") {
-    return { data: [], receipts: [] };
+    const filePath = path.join(process.cwd(), "fixtures", "new_pools.json");
+    if (!existsSync(filePath)) return { data: [], receipts: [] };
+    const body: unknown = JSON.parse(readFileSync(filePath, "utf8"));
+    const rows = parsePools(body);
+    return {
+      data: rows,
+      receipts: [
+        receipt({
+          source: "coingecko",
+          endpoint,
+          field: "data",
+          value: rows.length,
+          fetchedAt: "2026-01-01T00:00:00.000Z",
+          dataMode: "synthetic",
+          docsUrl,
+        }),
+      ],
+    };
   }
   try {
     const body = await liveGet(endpoint);
@@ -533,7 +551,7 @@ export async function getNewPools(): Promise<ProviderPayload<PoolRow[]>> {
             : 0,
           fetchedAt: new Date().toISOString(),
           dataMode: "live",
-          docsUrl: "https://docs.coingecko.com/reference/latest-pools-network",
+          docsUrl,
         }),
       ],
     };
