@@ -1,0 +1,18 @@
+{
+  "liquidity_ratio": { "warn": 0.01, "block": 0.05 },
+  "pool_age_hours": { "warn": 24, "block": 1 },
+  "top10_holders_pct": { "warn": 40, "block": 70 },
+  "gt_score_min": { "warn": 30 },
+  "volume_to_liquidity_max": { "warn": 20 },
+  "price_deviation_pct": { "warn": 2, "block": 5 },
+  "trustedIssuers": [
+    {
+      "symbol": "USDC",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "symbol": "USDT",
+      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+    }
+  ]
+}
