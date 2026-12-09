@@ -6,7 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "record:fixtures": "tsx scripts/record-fixtures.ts",
+    "pick:demos": "tsx scripts/pick-demo-tokens.ts",
+    "agent:cli": "tsx scripts/agent-cli.ts"
   },
   "dependencies": {
     "next": "16.5.1",
