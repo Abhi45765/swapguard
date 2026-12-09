@@ -14,7 +14,7 @@ const swapSchema = z.object({
 });
 
 const PATTERN =
-  /(\d+(?:\.\d+)?)\s*(usdc|usdt|sol)?\s+(?:into|for|to)\s+([1-9A-HJ-NP-Za-km-z]{32,44}|[A-Za-z][A-Za-z0-9._-]{0,23})/i;
+  /(\d+(?:\.\d+)?)\s*(usdc|usdt|sol)?\s+(?:into|for|to|in)\s+([1-9A-HJ-NP-Za-km-z]{32,44}|[A-Za-z][A-Za-z0-9._-]{0,23})/i;
 
 export function parseSwapRequest(message: string): ParsedSwap | null {
   const match = message.match(PATTERN);
