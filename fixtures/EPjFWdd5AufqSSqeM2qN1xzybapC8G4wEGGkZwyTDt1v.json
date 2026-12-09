@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "dataMode": "synthetic",
+    "label": "SYNTHETIC SAMPLE for development - replace with npm run record:fixtures",
+    "recordedAt": null
+  },
+  "tokenInfo": {
+    "data": {
+      "attributes": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "coingecko_coin_id": null,
+        "gt_score": 95,
+        "gt_verified": true,
+        "holders": {
+          "count": 2000000,
+          "distribution_percentage": {
+            "top_10": 18
+          }
+        },
+        "mint_authority": "no",
+        "freeze_authority": "yes",
+        "is_honeypot": "no"
+      }
+    }
+  },
+  "pools": {
+    "data": [
+      {
+        "attributes": {
+          "name": "USDC / USDC",
+          "pool_created_at": "2020-10-01T00:00:00.000Z",
+          "reserve_in_usd": "80000000",
+          "volume_usd": {
+            "h24": "20000000"
+          },
+          "price_change_percentage": {
+            "h24": "0.01"
+          },
+          "fdv_usd": "320000000",
+          "market_cap_usd": "240000000"
+        }
+      }
+    ]
+  },
+  "topHolders": {
+    "data": {
+      "attributes": {
+        "holders": [
+          {
+            "rank": 1,
+            "address": "HolderUSDC111111111111111111111111111",
+            "label": null,
+            "percentage": "9"
+          }
+        ]
+      }
+    }
+  },
+  "price": {
+    "data": {
+      "attributes": {
+        "token_prices": {
+          "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "1.00"
+        }
+      }
+    }
+  },
+  "rpcMint": {
+    "result": {
+      "value": {
+        "data": {
+          "parsed": {
+            "info": {
+              "mintAuthority": null,
+              "freezeAuthority": "FreezeAuthUSDC11111111111111111111",
+              "supply": "8000000000000000",
+              "decimals": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "jupiterQuote": {
+    "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "inAmount": "500000000",
+    "outAmount": "500000000",
+    "priceImpactPct": "0.01",
+    "slippageBps": 50
+  }
+}

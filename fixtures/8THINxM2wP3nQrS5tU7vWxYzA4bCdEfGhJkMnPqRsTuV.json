@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "dataMode": "synthetic",
+    "label": "SYNTHETIC SAMPLE for development - replace with npm run record:fixtures",
+    "recordedAt": null
+  },
+  "tokenInfo": {
+    "data": {
+      "attributes": {
+        "address": "8THINxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
+        "name": "Thin Example",
+        "symbol": "THINX",
+        "coingecko_coin_id": null,
+        "gt_score": 45,
+        "gt_verified": false,
+        "holders": {
+          "count": 900,
+          "distribution_percentage": {
+            "top_10": 52
+          }
+        },
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "no"
+      }
+    }
+  },
+  "pools": {
+    "data": [
+      {
+        "attributes": {
+          "name": "THINX / USDC",
+          "pool_created_at": "2026-12-08T00:00:00.000Z",
+          "reserve_in_usd": "20000",
+          "volume_usd": {
+            "h24": "8000"
+          },
+          "price_change_percentage": {
+            "h24": "-6.4"
+          },
+          "fdv_usd": "80000",
+          "market_cap_usd": "60000"
+        }
+      }
+    ]
+  },
+  "topHolders": {
+    "data": {
+      "attributes": {
+        "holders": [
+          {
+            "rank": 1,
+            "address": "HolderTHINX111111111111111111111111111",
+            "label": null,
+            "percentage": "26"
+          }
+        ]
+      }
+    }
+  },
+  "price": {
+    "data": {
+      "attributes": {
+        "token_prices": {
+          "8THINxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV": "0.04"
+        }
+      }
+    }
+  },
+  "rpcMint": {
+    "result": {
+      "value": {
+        "data": {
+          "parsed": {
+            "info": {
+              "mintAuthority": null,
+              "freezeAuthority": null,
+              "supply": "500000000000",
+              "decimals": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "jupiterQuote": {
+    "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outputMint": "8THINxM2wP3nQrS5tU7vWxYzA4bCdEfGhJkMnPqRsTuV",
+    "inAmount": "500000000",
+    "outAmount": "12000000000",
+    "priceImpactPct": "1.8",
+    "slippageBps": 50
+  }
+}
