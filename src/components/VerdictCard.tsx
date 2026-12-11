@@ -1,11 +1,11 @@
 import type { AgentResponse } from "@/lib/types";
 import { jupiterSwapUrl, numbersBadge, showJupiterLink, tradeLine, verdictView } from "@/lib/ui";
 
-const TONE: Record<string, string> = {
-  green: "border-emerald-700 bg-emerald-700 text-white",
-  amber: "border-amber-700 bg-amber-600 text-zinc-950",
-  red: "border-red-800 bg-red-700 text-white",
-  grey: "border-zinc-600 bg-zinc-600 text-white",
+const PANEL: Record<string, string> = {
+  green: "bg-[#12392c] text-emerald-50",
+  amber: "bg-[#3a2c12] text-amber-50",
+  red: "bg-[#3d1720] text-rose-50",
+  grey: "bg-[#1c2438] text-slate-100",
 };
 
 export function VerdictCard({ response }: { response: AgentResponse }) {
@@ -14,37 +14,34 @@ export function VerdictCard({ response }: { response: AgentResponse }) {
   const view = verdictView(assessment.verdict);
   const badge = numbersBadge(response.explanation);
   const jupiter = showJupiterLink(assessment.verdict);
+  const sentences = response.explanation.text.split(/(?<=\.)\s+/);
+  const lead = sentences.slice(0, 2).join(" ");
+  const rest = sentences.slice(2).join(" ");
 
   return (
-    <section className={`grid gap-3 rounded-2xl border-2 p-4 sm:p-6 ${TONE[view.tone]}`} aria-label="Verdict">
-      <p className="text-sm font-bold tracking-widest">{view.label}</p>
-      <h2 className="text-3xl font-semibold leading-tight sm:text-5xl">{view.headline}</h2>
-      <p className="text-lg font-medium">
-        {assessment.token.name} ({assessment.token.symbol})
+    <section className={`rounded-[28px] px-6 py-8 sm:px-10 ${PANEL[view.tone]}`} aria-label="Verdict">
+      <p className="text-xs font-semibold tracking-[0.18em] uppercase opacity-80">{view.label}</p>
+      <h2 className="mt-2 max-w-3xl text-4xl font-semibold tracking-tight sm:text-6xl">{view.headline}</h2>
+      <p className="mt-4 text-lg">
+        {assessment.token.name} · {tradeLine(assessment.input, assessment.token.symbol)}
       </p>
-      <p>{tradeLine(assessment.input, assessment.token.symbol)}</p>
-      <p className="text-base leading-relaxed">{response.explanation.text}</p>
-      <p
-        className={`inline-flex w-fit max-w-full rounded-full px-3 py-1 text-sm font-semibold ${
-          badge.verified ? "bg-emerald-950 text-emerald-50" : "bg-zinc-200 text-zinc-900"
-        }`}
-      >
-        {badge.text}
-      </p>
+      <p className="mt-5 max-w-3xl text-sm leading-relaxed opacity-90">{lead}</p>
+      {rest ? (
+        <details className="mt-3 max-w-3xl">
+          <summary className="min-h-11 cursor-pointer py-2 text-sm opacity-80">Read the full note</summary>
+          <p className="pb-2 text-sm leading-relaxed opacity-80">{rest}</p>
+        </details>
+      ) : null}
+      <p className="mt-4 inline-flex rounded-full bg-black/25 px-3 py-1 text-sm">{badge.text}</p>
       {jupiter ? (
-        <p className="text-sm">
-          <a
-            className="font-semibold underline underline-offset-2"
-            href={jupiterSwapUrl(assessment.token.mint)}
-            rel="noreferrer"
-            target="_blank"
-          >
-            Open in Jupiter
+        <p className="mt-4 text-sm">
+          <a className="font-semibold underline underline-offset-4" href={jupiterSwapUrl(assessment.token.mint)} rel="noreferrer" target="_blank">
+            Open this pair in Jupiter
           </a>
-          <span className="mt-1 block">Opens a third-party site. SwapGuard does not execute swaps.</span>
+          <span className="mt-1 block opacity-75">That site is someone else’s. SwapGuard does not send the swap.</span>
         </p>
       ) : null}
-      <p className="text-sm">Not financial advice. SwapGuard never signs or sends transactions.</p>
+      <p className="mt-4 text-sm opacity-75">Not financial advice. SwapGuard never signs or sends a transaction.</p>
     </section>
   );
 }

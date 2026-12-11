@@ -5,12 +5,12 @@ import type { AgentResponse, Status } from "@/lib/types";
 import { Attribution } from "@/components/Attribution";
 import { SOURCE_LABEL, formatReceiptJson, groupChecks } from "@/lib/ui";
 
-const PILL: Record<Status, { icon: string; className: string }> = {
-  OK: { icon: "✓", className: "bg-emerald-100 text-emerald-950 dark:bg-emerald-900 dark:text-emerald-50" },
-  WARN: { icon: "!", className: "bg-amber-200 text-amber-950" },
-  BLOCK: { icon: "✕", className: "bg-red-200 text-red-950" },
-  UNAVAILABLE: { icon: "–", className: "bg-zinc-200 text-zinc-900 dark:bg-zinc-700 dark:text-zinc-50" },
-  SKIPPED: { icon: "–", className: "bg-zinc-200 text-zinc-900 dark:bg-zinc-700 dark:text-zinc-50" },
+const TONE: Record<Status, string> = {
+  OK: "text-emerald-300",
+  WARN: "text-amber-200",
+  BLOCK: "text-rose-300",
+  UNAVAILABLE: "text-[#9aa6c3]",
+  SKIPPED: "text-[#9aa6c3]",
 };
 
 export function EvidenceReceipt({ response }: { response: AgentResponse }) {
@@ -37,91 +37,51 @@ export function EvidenceReceipt({ response }: { response: AgentResponse }) {
   }
 
   return (
-    <section className="grid gap-3" aria-label="Evidence receipt">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 className="text-lg font-semibold">Evidence receipt</h2>
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            className="min-h-11 rounded-lg border border-zinc-400 px-3 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:border-zinc-600"
-            onClick={() => void copy()}
-          >
-            {copied ? "Copied" : "Copy receipt as JSON"}
+    <section className="rounded-[24px] border border-white/10 bg-[#12182b] p-5" aria-label="Evidence receipt">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-sm font-semibold">Why, in numbers</h2>
+        <div className="flex gap-3 text-sm">
+          <button type="button" className="min-h-11 text-[#8eb6ff]" onClick={() => void copy()}>
+            {copied ? "Copied" : "Copy"}
           </button>
-          <button
-            type="button"
-            className="min-h-11 rounded-lg border border-zinc-400 px-3 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:border-zinc-600"
-            onClick={download}
-          >
-            Download receipt
+          <button type="button" className="min-h-11 text-[#8eb6ff]" onClick={download}>
+            Download
           </button>
         </div>
       </div>
-      <div className="overflow-hidden rounded-xl border border-zinc-300 dark:border-zinc-700">
-        <table className="w-full table-fixed border-collapse text-left text-sm">
-          <thead className="sr-only">
-            <tr>
-              <th>Check</th>
-              <th>Result</th>
-              <th>Value</th>
-              <th>Threshold</th>
-            </tr>
-          </thead>
-          <tbody>
-            {checks.map((check) => {
-              const pill = PILL[check.status];
-              const linked = check.receiptIds.map((id) => receipts.get(id)).filter((item) => item !== undefined);
-              return (
-                <tr key={check.id} className="border-t border-zinc-200 align-top dark:border-zinc-800">
-                  <td className="px-3 py-3" colSpan={4}>
-                    <div className="grid gap-2 sm:grid-cols-2">
-                      <p className="font-medium sm:col-span-2">{check.title}</p>
-                      <p>
-                        <span className="block text-xs font-semibold uppercase tracking-wide text-zinc-500">Result</span>
-                        <span className={`mt-1 inline-flex min-h-8 items-center gap-1 rounded-full px-2 py-1 text-xs font-bold ${pill.className}`}>
-                          <span aria-hidden="true">{pill.icon}</span>
-                          {check.status}
-                        </span>
-                      </p>
-                      <p className="break-words">
-                        <span className="block text-xs font-semibold uppercase tracking-wide text-zinc-500">Value</span>
-                        {check.display}
-                      </p>
-                      <p className="break-words sm:col-span-2">
-                        <span className="block text-xs font-semibold uppercase tracking-wide text-zinc-500">Threshold</span>
-                        {check.threshold ?? "—"}
-                      </p>
-                    </div>
-                    <p className="mt-2 text-zinc-700 dark:text-zinc-300">{check.explanation}</p>
-                    {linked.length > 0 ? (
-                      <details className="mt-2">
-                        <summary className="min-h-11 cursor-pointer py-2 font-medium">Show sources</summary>
-                        <ul className="grid gap-2 pb-2">
-                          {linked.map((receipt) => (
-                            <li key={receipt.id} className="rounded-lg bg-zinc-50 p-3 dark:bg-zinc-900">
-                              <p>Source: {SOURCE_LABEL[receipt.source]}</p>
-                              <p className="break-all">Endpoint: {receipt.endpoint}</p>
-                              <p className="break-all">Field: {receipt.field}</p>
-                              <p className="break-all">Value: {receipt.value === null ? "null" : String(receipt.value)}</p>
-                              <p>Fetched: {receipt.fetchedAt}</p>
-                              {receipt.docsUrl ? (
-                                <a className="underline" href={receipt.docsUrl} rel="noreferrer" target="_blank">
-                                  Docs
-                                </a>
-                              ) : null}
-                            </li>
-                          ))}
-                        </ul>
-                      </details>
-                    ) : null}
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
+      <div className="mt-3 divide-y divide-white/10">
+        {checks.map((check) => {
+          const linked = check.receiptIds.map((id) => receipts.get(id)).filter((item) => item !== undefined);
+          return (
+            <article key={check.id} className="py-3">
+              <div className="flex items-baseline justify-between gap-3">
+                <p className="text-sm text-white">{check.title}</p>
+                <p className={`text-xs font-semibold ${TONE[check.status]}`}>{check.status}</p>
+              </div>
+              <p className="mt-1 text-sm text-[#d5def6]">{check.display}</p>
+              <p className="mt-1 text-xs text-[#9aa6c3]">{check.explanation}</p>
+              {linked.length > 0 ? (
+                <details>
+                  <summary className="min-h-11 cursor-pointer py-2 text-xs text-[#8eb6ff]">Where this number came from</summary>
+                  <ul className="grid gap-2 pb-2">
+                    {linked.map((receipt) => (
+                      <li key={receipt.id} className="text-xs text-[#9aa6c3]">
+                        <p>{SOURCE_LABEL[receipt.source]} · {receipt.field}</p>
+                        <p className="break-all text-[#d5def6]">{receipt.value === null ? "null" : String(receipt.value)}</p>
+                        <p className="break-all">{receipt.endpoint}</p>
+                        {receipt.docsUrl ? (
+                          <a className="underline" href={receipt.docsUrl} rel="noreferrer" target="_blank">Docs</a>
+                        ) : null}
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              ) : null}
+            </article>
+          );
+        })}
       </div>
-      <Attribution />
+      <Attribution className="mt-3" />
     </section>
   );
 }

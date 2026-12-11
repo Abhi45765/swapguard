@@ -5,15 +5,13 @@ const rows = policySummary(policy as PolicyView);
 
 export function PolicyPanel() {
   return (
-    <details className="rounded-xl border border-zinc-300 bg-white dark:border-zinc-700 dark:bg-zinc-950">
-      <summary className="min-h-11 cursor-pointer px-4 py-3 text-sm font-semibold">
-        Safety thresholds (read only)
-      </summary>
-      <dl className="grid gap-2 border-t border-zinc-200 px-4 py-3 text-sm dark:border-zinc-800">
+    <details className="rounded-[24px] border border-white/10 bg-[#12182b]">
+      <summary className="min-h-14 cursor-pointer px-5 py-4 text-sm font-medium">The rules it uses</summary>
+      <dl className="grid gap-3 border-t border-white/10 px-5 py-4 text-sm sm:grid-cols-2">
         {rows.map((row) => (
-          <div key={row.label} className="grid gap-0.5 sm:grid-cols-[16rem_1fr] sm:gap-3">
-            <dt className="text-zinc-600 dark:text-zinc-400">{row.label}</dt>
-            <dd>{row.value}</dd>
+          <div key={row.label} className="rounded-2xl bg-black/25 px-4 py-3">
+            <dt className="text-[#9aa6c3]">{row.label}</dt>
+            <dd className="mt-1 text-white">{row.value}</dd>
           </div>
         ))}
       </dl>
